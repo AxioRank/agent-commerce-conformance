@@ -1,0 +1,72 @@
+{
+  "name": "@axiorank/audit-verify",
+  "version": "0.5.0",
+  "description": "Independently verify AxioRank audit receipts, agent-commerce conformance seals, and agent reputation credentials offline. Merkle inclusion proofs, Ed25519 signed tree heads, delegation provenance, human-approval signatures, witness co-signatures, agent-purchase mandate conformance, and agent track-record attestations. Zero dependencies.",
+  "license": "MIT",
+  "homepage": "https://github.com/AxioRank/agent-commerce-conformance",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AxioRank/agent-commerce-conformance.git"
+  },
+  "bugs": "https://github.com/AxioRank/agent-commerce-conformance/issues",
+  "author": "AxioRank",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "audit-verify": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "axiorank",
+    "audit",
+    "transparency-log",
+    "merkle",
+    "rfc6962",
+    "certificate-transparency",
+    "ed25519",
+    "receipt",
+    "verify",
+    "tamper-evident",
+    "provenance",
+    "compliance",
+    "agentic-commerce",
+    "agent-payments",
+    "mandate",
+    "conformance"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "gen-vectors": "node scripts/gen-vectors.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsup": "^8.3.5",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
